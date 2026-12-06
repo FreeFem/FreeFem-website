@@ -1,6 +1,37 @@
 {
   "articles": [
     {
+      "paperId": "72896588e695f8ae2977869b4b20d5cf1c56bf59",
+      "url": "https://www.semanticscholar.org/paper/72896588e695f8ae2977869b4b20d5cf1c56bf59",
+      "title": "Application of FreeFem++ to Solving Transport Phenomena Problems in Chemical Engineering",
+      "openAccessPdf": {
+        "url": "https://media.sciltp.com/articles/2611005680/2611005680.pdf",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.53941/acpa.2026.100002?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.53941/acpa.2026.100002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "publicationDate": "2026-12-01",
+      "authors": [
+        {
+          "authorId": "6600053",
+          "name": "J. Valverde"
+        },
+        {
+          "authorId": "2591794698",
+          "name": "Sayda Alvárez-Romero"
+        },
+        {
+          "authorId": "145796649",
+          "name": "V. Ferro"
+        },
+        {
+          "authorId": "1412426539",
+          "name": "A. Giroir-Fendler"
+        }
+      ],
+      "abstract": "This work presents a series of classical transport phenomena examples solved using FreeFEM++. Integrating FreeFEM++ into transport phenomena courses enhances students’ understanding of both the finite element method and the physical principles involved, and provides the community with fully reproducible, open-source scripts that can be run, modified and extended. The solutions aligned well with theoretical expectations: transient systems reach equilibrium over time, and parameters such as the effectiveness factor were computed numerically and compared with analytical values, showing quantitative agreement across the range of Thiele moduli. At long times, the concentration profile within a catalyst particle in the transient diffusion–reaction problem approaches the steady-state solution. In a consecutive reaction scheme, the intermediate species exhibited a maximum along the reactor length. An obstacle within the pipe or reactor was shown to enhance the mixing of incoming species, as visible in the figures. Mesh- and time-step-independence studies confirmed that the reported profiles are independent of the discretization. The methodology is readily extendable to other processes and objectives."
+    },
+    {
       "paperId": "18ca831a6f6d85df5be638805f310a0d8229ac7d",
       "url": "https://www.semanticscholar.org/paper/18ca831a6f6d85df5be638805f310a0d8229ac7d",
       "title": "Projection-difference implicit scheme for one-dimensional equations of hemodynamics",
@@ -310,25 +341,6 @@
         }
       ],
       "abstract": "The paper addresses the formulation of plane elasticity problems in terms of stresses and their numerical solution by the Galerkin finite element method. Based on the equilibrium equations, geometric relations, and physical laws of elasticity, a system of differential equations describing the plane stress state of an elastic medium is derived. The Galerkin method yields the weak form of the boundary value problem and a discrete model suitable for computer implementation. The bilinear forms and local finite element matrices required to assemble the global algebraic system are constructed. The algorithms are implemented in C++ and FreeFEM++. The approach is verified on the classical Kirsch problem of stress distribution around a circular hole in an elastic plate: both implementations agree well with each other and with known analytical solutions, confirming the correctness of the formulation and the applicability of the method."
-    },
-    {
-      "paperId": "3b4407f8ae4c470560f2c2d2cfb28e020da413a7",
-      "url": "https://www.semanticscholar.org/paper/3b4407f8ae4c470560f2c2d2cfb28e020da413a7",
-      "title": "A Review of Finite Element Methods for Fluid-Structure Interactions",
-      "openAccessPdf": {
-        "url": "",
-        "status": "CLOSED",
-        "license": null,
-        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.4208/cicp.oa-2025-0165?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4208/cicp.oa-2025-0165, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
-      },
-      "publicationDate": "2026-07-01",
-      "authors": [
-        {
-          "authorId": "2293407500",
-          "name": "Yong-Xing Wang"
-        }
-      ],
-      "abstract": "We present a comprehensive review of finite element methods (FEM) for solving fluid–structure interaction (FSI) problems. Our aim is to systematically categorise and compare these methods based on three key aspects: mesh type, coupling strategy, and the choice of solved variables. For each method, we highlight its respective advantages and limitations. In addition, we formulate and compare the finite element weak forms of the various approaches, employing Newton’s method to linearise nonlinear terms at the continuous functional level. We implement six FSI methods in the open-source software package FreeFEM++, and compare these methods based on three benchmarks."
     }
   ]
 }
